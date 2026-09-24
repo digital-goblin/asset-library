@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MOVABLE-TYPE Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=VT323&display=swap">
+<style>
+:root{color-scheme:dark;--desk:#261c10;--paper:#ece4d2;--paper2:#e0d4b8;--ink:#2a2013;--ink2:#5b4a33;--gold:#f0d492;--rust:#a86234;--dim:#b8a47e;--line:#4a3a26}
+*{box-sizing:border-box}html,body{margin:0;background:var(--desk);color:var(--paper)}
+body{font-family:Alegreya,Georgia,serif;font-size:17px;line-height:1.5;padding-inline:clamp(16px,3vw,40px);padding-block:32px 64px}
+main{max-width:1060px;margin-inline:auto}
+h1{font-family:VT323,monospace;font-weight:400;font-size:clamp(44px,8vw,76px);line-height:.95;color:var(--gold);margin:0 0 10px;letter-spacing:.02em}
+p.lede{color:var(--dim);max-width:60ch;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
+.card{display:flex;flex-direction:column;gap:6px;background:var(--paper);color:var(--ink);padding:18px 18px 20px;text-decoration:none;border-radius:1px;box-shadow:0 1px 0 #0006}
+.card:hover,.card:focus-visible{background:var(--gold);outline:none}
+.card .k{font-family:VT323,monospace;font-size:19px;letter-spacing:.06em;text-transform:uppercase;color:var(--rust)}
+.card b{font-size:23px;line-height:1.15}
+.card span:last-child{color:var(--ink2)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:12px;color:var(--dim);font-size:15px}
+</style></head><body><main>
+<h1>MOVABLE-TYPE Library</h1>
+<p class="lede">Everything we have to build the game with. Each library shows the first 50 pieces of a pack; tap <i>Show more</i> for the rest, and tap any piece to see it bigger.</p>
+<div class="grid"><a class="card" href="asset-ledger/"><span class="k">436 packs</span><b>Asset Ledger</b><span>Every sprite pack: weapons, armour, food, potions, creatures, props and the Pixel 1992 sets.</span></a><a class="card" href="ui-kit/"><span class="k">51 packs</span><b>UI Kit Drawer</b><span>Interface kits, the Map of the Realm, clocks & weather, books, paper, frames and icons.</span></a><a class="card" href="stationery/"><span class="k">131 packs</span><b>Stationer's Drawer</b><span>Banners, ribbons, borders, dividers, stamps and papers for the newspaper itself.</span></a><a class="card" href="game-kit/"><span class="k">4 screens</span><b>Game Kit</b><span>Playable mockups: the editor&rsquo;s desk, the lore archive, the title menu and the realm map.</span></a><a class="card" href="type-case/"><span class="k">fonts</span><b>Type Case</b><span>Every font with headline, subheadline and body specimens.</span></a><a class="card" href="inspiration/"><span class="k">references</span><b>Inspiration Wall</b><span>The reference pile, sorted by the part of the paper it feeds.</span></a></div>
+<footer>Art belongs to its pack authors and is licensed to us for the game only. Please don't share or reuse the files.</footer>
+</main></body></html>
